@@ -2,7 +2,7 @@ Hey! Here is where I keep the projects I've worked on (most are private)
 
 **Projects:**  
 
-[Graduate Capstone](https://github.com/isabellegoebel/capstone) - Physics-Informed Neural Network and C++ DLL    
+[Graduate Capstone](https://github.com/isabellegoebel/capstone) - LSTM Neural Network and C++ DLL    
 [COEQWAL](https://github.com/isabellegoebel/coeqwal) - Water Operations Framework   
 CE 206 - Yolo Bypass Expansion with HEC-HMS   
 CE 203N - Water Temperature Modeling     
